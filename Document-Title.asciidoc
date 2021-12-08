@@ -1,4 +1,3 @@
-= Document Title
 :reproducible:
 
 This is a basic AsciiDoc document by {author}.
